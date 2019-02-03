@@ -46,18 +46,18 @@ Header of this music format start with "P41A". After some googling there is one 
 #### Pictures
 
 There are couple of assets which are stricly used as pictues in the game:
-* IPIC - Excellent
-* HPIC - Excellent
-* CHAR - Excellent
-* LALP - Good, problem with palette interpretation?
-* L6LP - Good, problem with palette interpretation?
-* L2LP - Good, problem with palette interpretation?
-* L1LP - Good, problem with palette interpretation?
-* MPIC - Good, lacks palette data, probably somewhere in executable
-* ETXT - Good, lacks palette data, probably somewhere in executable
-* ENDP - Excellent
-* ENDA - Good, probably uses palette from ENDP picture, also missing positions, sizes and timings of frames
-* CHAD - Good, lacks palette data, probably somewhere in executable
+* IPIC - Intro picure that shows up when game starts
+* HPIC - Highscore background picture
+* CHAR - Character selection picture
+* LALP - Level A intro picture. **Note: problem with palette interpretation.**
+* L6LP - Level 6 intro picture. **Note: problem with palette interpretation.**
+* L2LP - Level 2 intro picture. **Note: problem with palette interpretation.**
+* L1LP - Level 1 intro picture. **Note: problem with palette interpretation.**
+* MPIC - Main menu picture. **Note: lacks palette data, probably can be found somewhere in executable.**
+* ETXT - End text picture.  **Note: lacks palette data, probably can be found in executable.**
+* ENDP - End animation background picture.
+* ENDA - End animation frames. **Note: lacks palette data, probably uses palette from ENDP picture, also missing positions, sizes and timings of frames.**
+* CHAD - Character info screens. **Note: lacks palette data, probably somewhere in executable.**
 
 #### Sounds
 
