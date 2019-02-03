@@ -5,7 +5,7 @@
 Most of assets from Amiga ABSE and ABHC are compressed using "The Imploder" type of compression. More on that at:
 https://www.exotica.org.uk/wiki/Imploder_file_formats
 
-After decompressing, most of the files purpose is easy to guess.
+After decompressing, most of the files format is easy to guess.
 
 ## Details
 
