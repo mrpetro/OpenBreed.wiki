@@ -1,1 +1,1 @@
-Tech demos
+[Tech demos](https://github.com/mrpetro/OpenBreed/wiki/Tech-demos)
