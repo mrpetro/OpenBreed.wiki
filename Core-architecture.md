@@ -1,0 +1,1 @@
+This section describes architecture of game engine core.
