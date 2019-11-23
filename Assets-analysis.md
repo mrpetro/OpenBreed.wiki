@@ -1,6 +1,4 @@
-# Assets analysis
-
-## Summary
+# Summary
 
 This page describes various assets that can be found in all three games. Descriptions could also contain notes about missing asset data, format or their purpose. 
 Most of assets from Amiga ABSE and ABHC are compressed using "The Imploder" type of compression. More on that at:
@@ -8,15 +6,15 @@ https://www.exotica.org.uk/wiki/Imploder_file_formats
 
 After decompressing, most of the files format is easy to guess.
 
-## Details
+# Details
 
-### Alien Breed (Special Edition 92) 
+## Alien Breed (Special Edition 92) 
 
 *TODO*
 
-### Alien Breed II: Horror continues
+## Alien Breed II: Horror continues
 
-#### Maps
+### Maps
 There are total of 17 maps available in this game:
 * MMA3
 * MMA2
@@ -38,13 +36,13 @@ There are total of 17 maps available in this game:
 
 Map files consists from blocks of data. Data block begins with four letter word, followign with unsigned integer length (4 bytes).
 
-#### Music
+### Music
 There seam to be only one music asset here:
 * MUSC
 
 Header of this music format start with "P41A". After some googling there is one hit that is some sort of ProTracter Mod packed variation or something, requires more investigation.
 
-#### Pictures
+### Pictures
 
 There are couple of assets which are stricly used as pictues in the game:
 * IPIC - Intro picure that shows up when game starts
@@ -60,7 +58,7 @@ There are couple of assets which are stricly used as pictues in the game:
 * ENDA - End animation frames. **Note: lacks palette data, probably uses palette from ENDP picture, also missing positions, sizes and timings of frames.**
 * CHAD - Character info screens. **Note: lacks palette data, probably somewhere in executable.**
 
-#### Sounds
+### Sounds
 
 There are two sound file assets for this game:
 * L1CS
@@ -68,7 +66,7 @@ There are two sound file assets for this game:
 
 Problem with those assets is that those are mashups of sounds. There is no data present about begining and end of each sound as well as sound tempo. Again probably this data is hardcoded somewhere is game executable.
 
-#### Sprite sets
+### Sprite sets
 
 Sprite assets for this game are actualy sprite galery images. Here are the file names of sprite images:
 * HSP2 
@@ -91,7 +89,7 @@ Sprite assets for this game are actualy sprite galery images. Here are the file 
 
 So there is a problem here. In order to have sprite from image, there must be additional information provided as position and size for each sprite. Those are probably stored in game executable. Also there is no palette data attached to any sprite gallery, palette is probably being read from MAP file when game loads: 
 
-### Alien Breed: Tower Assault
+## Alien Breed: Tower Assault
 
 *TODO*
 
