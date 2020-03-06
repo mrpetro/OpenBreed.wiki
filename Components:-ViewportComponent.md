@@ -3,6 +3,7 @@
 
 ## Associated components
 * **PositionComponent**
+* **CameraComponent**
 
 ## Purpose
 Stores viewport rectangle width and height and camera entity ID.
