@@ -1,3 +1,3 @@
-This section will describe entity components
+This section describes various entity components:
 
-TODO
+* [ViewportComponent](https://github.com/mrpetro/OpenBreed/wiki/Components:-ViewportComponent)
