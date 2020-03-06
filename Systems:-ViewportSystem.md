@@ -1,7 +1,7 @@
 ## Associated components
-* *ViewportComponent*
-* *PositionComponent*
-* *CameraComponent*
+* **ViewportComponent**
+* **PositionComponent**
+* **CameraComponent**
 
 ## Purpose
 This system is rendering each viewport entity with their associated camera entity FOV.
