@@ -40,7 +40,8 @@ Map files consists from blocks of data. Data block begins with four letter word,
 There seam to be only one music asset here:
 * MUSC
 
-Header of this music format start with "P41A". After some googling there is one hit that is some sort of ProTracter Mod packed variation or something, requires more investigation.
+Header of this music format start with "P41A". It's The Player 4.1a. Reference:
+https://www.exotica.org.uk/wiki/The_Player_4.x
 
 ### Pictures
 
@@ -64,11 +65,11 @@ There are two sound file assets for this game:
 * L1CS
 * L1SP
 
-Problem with those assets is that those are mashups of sounds. There is no data present about begining and end of each sound as well as sound tempo. Again probably this data is hardcoded somewhere is game executable.
+Problem with those assets is that those are mashups of sounds. There is no data present about beginning and end of each sound as well as sound tempo. Again probably this data is hard-coded somewhere is game executable.
 
 ### Sprite sets
 
-Sprite assets for this game are actualy sprite galery images. Here are the file names of sprite images:
+Sprite assets for this game are actually sprite galery images. Here are the file names of sprite images:
 * HSP2 
 * HSP3 
 * HSP4 
