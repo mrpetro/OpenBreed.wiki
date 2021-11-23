@@ -31,6 +31,13 @@
 
 ## ABHC
 
+* [ ] Implement readers for all game assets
+
+  * [ ] Implement ATN! exploder (decruncher) for game assets
+
+  * [ ] Implement P41A player for MUSC file
+
+  * [ ] Retrieve/restore information for sound file samples
 
 # v0.9
 
