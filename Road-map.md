@@ -5,7 +5,7 @@
 
 ## Engine
 
-* [ ] Implement ECS based sound system support with OpenAL
+* [x] Implement ECS based sound system support with OpenAL
 
 
 ## ABTA
