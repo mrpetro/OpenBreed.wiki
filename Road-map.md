@@ -8,25 +8,23 @@
 * [ ] Implement ECS based sound system support with OpenAL
 
 
-
-
 ## ABTA
 
-* Sound implementation
+* [ ] Sound implementation
 
-  * Implement all in game sounds. 
+  * [ ] Implement all in game sounds. 
 
-  * Implement menu / end screen music
+  * [ ] Implement menu / end screen music
 
-* Weapons implementation
+* [ ] Weapons implementation
 
-* Characters implementation
+* [ ] Characters implementation
 
-  * Implement AI for monsters
+  * [ ] Implement AI for monsters
 
-* Maps implementation
+* [ ] Maps implementation
 
-  * Implement all map codes
+  * [ ] Implement all map codes
 
 
 # v0.6
