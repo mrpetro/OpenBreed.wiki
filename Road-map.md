@@ -10,6 +10,10 @@
 
 ## ABTA
 
+* [ ] Investigate & implement missing asset readers
+
+  * HUD bar graphics for both players
+  
 * [ ] Sound implementation
 
   * [ ] Implement all in game sounds. 
@@ -33,6 +37,8 @@
   * [ ] Implement intex network screen with menu
 
   * [ ] Implement smart card screen with messages 
+
+  * [ ] Implement in-game HUD for players
 
 
 # v0.6
