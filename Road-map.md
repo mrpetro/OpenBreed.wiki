@@ -26,6 +26,14 @@
 
   * [ ] Implement all map codes
 
+* [ ] Menus & screens
+
+  * [ ] Implement title screen with menu
+
+  * [ ] Implement intex network screen with menu
+
+  * [ ] Implement smart card screen with messages 
+
 
 # v0.6
 
