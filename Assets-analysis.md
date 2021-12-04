@@ -1,8 +1,10 @@
 # Summary
 
 This page describes various assets that can be found in all three games. Descriptions could also contain notes about missing asset data, format or their purpose. 
+
 Most of assets from Amiga ABSE and ABHC are compressed using "The Imploder" type of compression. More on that at:
 https://www.exotica.org.uk/wiki/Imploder_file_formats
+
 ABTA assets are contained (and mostly compressed) in one EPF archive file. 
 After decompressing, most of the file formats are easy to guess.
 
