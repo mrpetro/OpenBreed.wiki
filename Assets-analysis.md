@@ -3,8 +3,8 @@
 This page describes various assets that can be found in all three games. Descriptions could also contain notes about missing asset data, format or their purpose. 
 Most of assets from Amiga ABSE and ABHC are compressed using "The Imploder" type of compression. More on that at:
 https://www.exotica.org.uk/wiki/Imploder_file_formats
-
-After decompressing, most of the files format is easy to guess.
+ABTA assets are contained (and mostly compressed) in one EPF archive file. 
+After decompressing, most of the file formats are easy to guess.
 
 # Details
 
@@ -92,7 +92,9 @@ So there is a problem here. In order to have sprite from image, there must be ad
 
 ## Alien Breed: Tower Assault
 
-*TODO*
+### Maps
+
+There are whopping 55 maps available in this game. In EPF archive, each map is titled MAP.x where x is map number. Map numbers are used inside of map files for pointing the destination map when player will approach to one of map exits.
 
 
 
