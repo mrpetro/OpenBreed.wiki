@@ -10,9 +10,9 @@
 
 ## ABTA
 
-* [ ] Investigate & implement missing asset readers
+* [x] Investigate & implement missing asset readers
 
-  * HUD bar graphics for both players
+  * [x] HUD bar graphics for both players
   
 * [ ] Sound implementation
 
