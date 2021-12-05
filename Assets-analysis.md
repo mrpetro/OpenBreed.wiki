@@ -45,7 +45,7 @@ There seam to be only one music asset here:
 Header of this music format start with "P41A". It's The Player 4.1a. Reference:
 https://www.exotica.org.uk/wiki/The_Player_4.x
 
-### Pictures
+### Images
 
 There are couple of assets which are stricly used as pictues in the game:
 * IPIC - Intro picure that shows up when game starts
@@ -98,5 +98,25 @@ So there is a problem here. In order to have sprite from image, there must be ad
 
 There are whopping 55 maps available in this game. In EPF archive, each map is titled MAP.x where x is map number. Map numbers are used inside of map files for pointing the destination map when player will approach to one of map exits.
 
+### Images
+
+All images are stored in IFF format.
+Here is the list of image files:
+* EPSLOGO1.LBM - East Point Software logo 1 image
+* EPSLOGO2.LBM - East Point Software logo 2 image
+* OUTRO.LBM - Outro image
+* T17LOGO.LBM - Team 17 logo image
+* COMPUTER.LBM - Intex network computer screen image
+* IPC.LBM - IPC message screen image
+* SMARTPIC.LBM - Smart card message screen image
+* TITLEBAC.LBM - Title screen background image
+
+### Sounds
+
+### Music
+
+### Sprite sets
+
+### Tile sets
 
 
