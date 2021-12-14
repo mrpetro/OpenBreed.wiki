@@ -92,7 +92,7 @@ Sprite assets for this game are actually sprite galery images. Here are the file
 
 So there is a problem here. In order to have sprite from image, there must be additional information provided as position and size for each sprite. Those are probably stored in game executable. Also there is no palette data attached to any sprite gallery, palette is probably being read from MAP file when game loads: 
 
-## Alien Breed: Tower Assault
+## Alien Breed: Tower Assault (PC)
 
 ### Maps
 
@@ -171,6 +171,10 @@ Here is the list of image files:
 ### Sounds
 
 ### Music
+
+The game offers only one music track (But it's awsome!).
+* *TITLE.AMF* - It can be listened at title/menu screen. Its format is *Dual Module Player DSMI*. Little more information with links can be found at:
+http://fileformats.archiveteam.org/wiki/Dual_Module_Player_DSMI
 
 ### Sprite sets
 
