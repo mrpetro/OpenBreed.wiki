@@ -36,6 +36,8 @@
 
   * [ ] Implement intex network screen with menu
 
+  * [x] Implement mission screen with messages 
+
   * [x] Implement smart card screen with messages 
 
   * [ ] Implement in-game HUD for players
